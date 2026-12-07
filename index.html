@@ -261,7 +261,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
         <img src="fotos/perfil.jpg" alt="Foto de Nai Camargo">
         <div>
           <div class="row"><span>Criadora</span><b>Nai Camargo</b></div>
-          <div class="row"><span>Nichos</span><b>Maternidade · casa e deco · beleza · wellness</b></div>
+          <div class="row"><span>Nichos</span><b>Maternidade · moda · casa e deco · beleza · wellness</b></div>
           <div class="row"><span>Formato</span><b>Vídeo vertical</b></div>
           <div class="row"><span>Hora extra</span><b>Mãe de dois</b></div>
         </div>
@@ -456,7 +456,9 @@ const jobs = [
   {nicho:"Maternidade",marca:"Canguru",prod:"Canguru de bebê",d:"Eu cansei de viver num ciclo sem fim: bebê que só quer colo e a casa parada. Com o canguru, lavo a louça e estendo a roupa com ela junto.",f:["Narração","Problema e solução","Rotina real"],v:"canguru"},
   {nicho:"Casa e deco",marca:"Kandili",prod:"Vela Alma Brasileira",d:"Casa sofisticada e acolhedora ao mesmo tempo: o aroma frutado que deixa tudo mais alegre, até as amigas comentam.",f:["Storytelling","Casa e amigas","Ambiente"],v:"kandili-amigas"},
   {nicho:"Casa e deco",marca:"Kandili",prod:"Vela Cedar Grove",d:"Cheiro que fica na memória: do passeio na natureza ao aroma acendendo em casa.",f:["Conceitual","Natureza","Cenas de produto"],v:"kandili-cedar"},
-  {nicho:"Casa e deco",marca:"Kandili",prod:"Ritual de autocuidado",d:"Se autocuidado tivesse um cheiro, seria esse. Skincare, banho e a vela acesa, em tela dividida.",f:["Ritual","Tela dividida","Narração"],v:"kandili-autocuidado"}
+  {nicho:"Casa e deco",marca:"Kandili",prod:"Ritual de autocuidado",d:"Se autocuidado tivesse um cheiro, seria esse. Skincare, banho e a vela acesa, em tela dividida.",f:["Ritual","Tela dividida","Narração"],v:"kandili-autocuidado"},
+  {nicho:"Moda",marca:"Autoral",prod:"Uma saia, três looks",d:"Uma saia preta, três ocasiões: barzinho, passeio e date. Troca rápida de look com o nome de cada ocasião na tela.",f:["Uma peça, vários looks","Transição","Provador"],v:"moda-saia-3-looks"},
+  {nicho:"Moda",marca:"Autoral",prod:"GRWM, versão trabalho",d:"Arrume-se comigo pro trabalho: camisa, colete e jeans montados peça por peça, do roupão ao look pronto.",f:["GRWM","Peça por peça","Look completo"],v:"moda-grwm-trabalho"}
 ];
 const nichos2 = [...new Set(jobs.map(j => j.nicho))];
 const grid = document.getElementById('grid'), tabs = document.getElementById('tabs');
@@ -508,7 +510,7 @@ const ways = [
 document.getElementById('ways').innerHTML = ways.map(w => `<li><div><b>${w[0]}</b><span>${w[1]}</span></div></li>`).join('');
 
 const faq = [
-  ["Pra quais nichos você grava?","Principalmente maternidade, casa e deco, beleza e wellness. E topo testar produtos e serviços novos."],
+  ["Pra quais nichos você grava?","Principalmente maternidade, moda, casa e deco, beleza e wellness. E topo testar produtos e serviços novos."],
   ["Os vídeos servem pra anúncio pago?","Sim. Os roteiros funcionam no orgânico e no tráfego pago. O uso em anúncio entra no orçamento."],
   ["Quais são os direitos de uso?","A marca publica nos próprios canais. Prazo e uso em anúncio a gente define no fechamento."],
   ["Quantos ajustes estão incluídos?","O roteiro é aprovado por você antes da gravação. Ajustes de edição são combinados no fechamento."],

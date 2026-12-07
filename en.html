@@ -261,7 +261,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
         <img src="fotos/perfil.jpg" alt="Photo of Nai Camargo">
         <div>
           <div class="row"><span>Creator</span><b>Nai Camargo</b></div>
-          <div class="row"><span>Niches</span><b>Motherhood · home and decor · beauty · wellness</b></div>
+          <div class="row"><span>Niches</span><b>Motherhood · fashion · home and decor · beauty · wellness</b></div>
           <div class="row"><span>Format</span><b>Vertical video</b></div>
           <div class="row"><span>Overtime</span><b>Mom of two</b></div>
         </div>
@@ -456,7 +456,9 @@ const jobs = [
   {nicho:"Motherhood",marca:"Canguru",prod:"Baby carrier",d:"I was tired of living in an endless loop: a baby who only wants to be held and a house on pause. With the carrier, I do the dishes and hang the laundry with her close.",f:["Voice-over","Problem and solution","Real routine"],v:"canguru"},
   {nicho:"Home and decor",marca:"Kandili",prod:"Alma Brasileira candle",d:"A home that feels refined and cozy at once: the fruity scent that brightens everything, even friends notice.",f:["Storytelling","Home and friends","Ambience"],v:"kandili-amigas"},
   {nicho:"Home and decor",marca:"Kandili",prod:"Cedar Grove candle",d:"A scent that stays in your memory: from a walk in nature to the aroma filling the home.",f:["Conceptual","Nature","Product shots"],v:"kandili-cedar"},
-  {nicho:"Home and decor",marca:"Kandili",prod:"Self-care ritual",d:"If self-care had a scent, it would be this one. Skincare, a bath and the candle lit, in split screen.",f:["Ritual","Split screen","Voice-over"],v:"kandili-autocuidado"}
+  {nicho:"Home and decor",marca:"Kandili",prod:"Self-care ritual",d:"If self-care had a scent, it would be this one. Skincare, a bath and the candle lit, in split screen.",f:["Ritual","Split screen","Voice-over"],v:"kandili-autocuidado"},
+  {nicho:"Fashion",marca:"Original",prod:"One skirt, three looks",d:"One black skirt, three occasions: drinks, a day out and a date. Quick outfit changes with each occasion named on screen.",f:["One piece, many looks","Transition","Try-on"],v:"moda-saia-3-looks"},
+  {nicho:"Fashion",marca:"Original",prod:"GRWM, work edition",d:"Get ready with me for work: shirt, vest and jeans put together piece by piece, from bathrobe to finished look.",f:["GRWM","Piece by piece","Full look"],v:"moda-grwm-trabalho"}
 ];
 const nichos2 = [...new Set(jobs.map(j => j.nicho))];
 const grid = document.getElementById('grid'), tabs = document.getElementById('tabs');
@@ -508,7 +510,7 @@ const ways = [
 document.getElementById('ways').innerHTML = ways.map(w => `<li><div><b>${w[0]}</b><span>${w[1]}</span></div></li>`).join('');
 
 const faq = [
-  ["Which niches do you create for?","Mainly motherhood, home and decor, beauty and wellness. I’m also open to testing new products and services."],
+  ["Which niches do you create for?","Mainly motherhood, fashion, home and decor, beauty and wellness. I’m also open to testing new products and services."],
   ["Can the videos be used for paid ads?","Yes. The scripts work for organic and paid. Ad usage is included in the quote."],
   ["What are the usage rights?","The brand posts on its own channels. Duration and ad usage are agreed when we close the deal."],
   ["How many revisions are included?","You approve the script before filming. Editing revisions are agreed when we close the deal."],
