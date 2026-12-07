@@ -244,6 +244,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 .fstatus.ok{color:#1f7a4d;font-weight:700}.fstatus.err{color:var(--carimbo);font-weight:700}
 .hp{position:absolute;left:-9999px}
 @media(max-width:600px){.fgrid2{grid-template-columns:minmax(0,1fr)}}
+.hl{font-weight:700;background:linear-gradient(transparent 58%,var(--sol) 58%);padding:0 2px}
 </style>
 </head>
 <body class="grain">
@@ -285,7 +286,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
     <span class="stamp">UGC creator</span>
   </div>
   <div class="txt">
-    <p>I’m 25 and I currently work in sales, where I learned firsthand what makes someone decide to buy: understanding the customer’s pain, speaking their language and showing the product’s value in a clear, honest way.</p>
+    <p>I’m <span class="hl">25</span> and I currently work in <span class="hl">sales</span>, where I learned firsthand what makes someone decide to buy: <span class="hl">understanding the customer’s pain</span>, speaking their language and showing the product’s value in a clear, honest way.</p>
     <p>Now I’m bringing that experience into content. As a UGC creator, I turn products into authentic videos focused on something beyond views: <b>videos that turn into sales.</b></p>
   </div>
 </div></section>
@@ -463,7 +464,8 @@ const jobs = [
   {nicho:"Home and decor",marca:"Kandili",prod:"Cedar Grove candle",d:"A scent that stays in your memory: from a walk in nature to the aroma filling the home.",f:["Conceptual","Nature","Product shots"],v:"kandili-cedar"},
   {nicho:"Home and decor",marca:"Kandili",prod:"Self-care ritual",d:"If self-care had a scent, it would be this one. Skincare, a bath and the candle lit, in split screen.",f:["Ritual","Split screen","Voice-over"],v:"kandili-autocuidado"},
   {nicho:"Fashion",marca:"Original",prod:"One skirt, three looks",d:"One black skirt, three occasions: drinks, a day out and a date. Quick outfit changes with each occasion named on screen.",f:["One piece, many looks","Transition","Try-on"],v:"moda-saia-3-looks"},
-  {nicho:"Fashion",marca:"Original",prod:"GRWM, work edition",d:"Get ready with me for work: shirt, vest and jeans put together piece by piece, from bathrobe to finished look.",f:["GRWM","Piece by piece","Full look"],v:"moda-grwm-trabalho"}
+  {nicho:"Fashion",marca:"Original",prod:"GRWM, work edition",d:"Get ready with me for work: shirt, vest and jeans put together piece by piece, from bathrobe to finished look.",f:["GRWM","Piece by piece","Full look"],v:"moda-grwm-trabalho"},
+  {nicho:"Fashion",marca:"Original",prod:"Brás finds with prices",d:"Outfits thrifted in Brás, piece by piece, with each price on screen and a call to comment your favorite.",f:["Haul","Prices on screen","Comment CTA"],v:"moda-achados-bras"}
 ];
 const nichos2 = [...new Set(jobs.map(j => j.nicho))];
 const grid = document.getElementById('grid'), tabs = document.getElementById('tabs');
