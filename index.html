@@ -95,7 +95,7 @@ header .btn{min-height:44px;padding:0 16px}
 .bitem{display:flex;flex-direction:column;align-items:center;gap:8px;flex:none;width:96px}
 .bring{flex:none;width:84px;height:84px;aspect-ratio:1;box-sizing:border-box;border-radius:50%;padding:3px;background:conic-gradient(from 200deg,var(--sol),var(--carimbo),var(--lilas),var(--agua),var(--sol))}
 .bring span{display:grid;place-items:center;width:100%;height:100%;box-sizing:border-box;border-radius:50%;background:#fff;border:2px solid #fff;overflow:hidden}
-.bring img{width:82%;height:82%;object-fit:contain}
+.bring img{width:100%;height:100%;object-fit:cover;display:block}
 .bitem small{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;text-align:center;line-height:1.2}
 
 @media(max-width:600px){.brands{flex-direction:column;align-items:flex-start;gap:8px}.bloop{width:100%}}
@@ -434,7 +434,7 @@ document.getElementById('rep2').innerHTML = rep('galeria', 14);
 document.getElementById('rep3').innerHTML = rep('aprovado', 6);
 
 const nichos = ["Maternidade","Casa e deco","Beleza","Skincare","Moda","Fitness","Corrida","Wellness","Bem-estar","Produtos infantis","Suplementos","Apps e serviços","Finanças","Viagem","Acessórios","Experiências"];
-const marcas = [["Zolah","logos/zolah.png"],["Annalirisbeauty","logos/annalirisbeauty.png"],["Kandili","logos/kandili.png"],["Tactivity","logos/tactivity.png"]];
+const marcas = [["Zolah","logos/avatar/zolah.jpg"],["Annalirisbeauty","logos/avatar/annalirisbeauty.jpg"],["Kandili","logos/avatar/kandili.jpg"],["Tactivity","logos/avatar/tactivity.jpg"]];
 const bm = marcas.map(([n,l]) => `<div class="bitem"><div class="bring"><span><img src="${l}" alt="Logo ${n}"></span></div><small>${n}</small></div>`).join('');
 document.getElementById('bloop').innerHTML = bm + bm + bm + bm;
 const m = nichos.map(n => `<span>${n}</span>`).join('');
