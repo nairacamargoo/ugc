@@ -310,7 +310,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
     <div><p class="lab" style="color:var(--agua);margin:0 0 12px">Arquivo de trabalhos</p><h2>Cada marca, uma ideia</h2><p>Vídeos que eu criei pra marcas, organizados por nicho. Toque no play pra assistir.</p></div>
     <div class="tabs" id="tabs" role="group" aria-label="Filtrar por nicho"></div>
   </div>
-  <div class="brands" aria-label="Marcas com que já trabalhei: Zolah, Annalirisbeauty, Kandili e Tactivity">
+  <div class="brands" aria-label="Marcas com que já trabalhei: Dove, Zolah, Annalirisbeauty, Kandili e Tactivity">
     <span class="lab">Marcas que já trabalhei</span>
     <div class="bloop"><div id="bloop"></div></div>
   </div>
@@ -435,7 +435,7 @@ document.getElementById('rep2').innerHTML = rep('galeria', 14);
 document.getElementById('rep3').innerHTML = rep('aprovado', 6);
 
 const nichos = ["Maternidade","Casa e deco","Beleza","Skincare","Moda","Fitness","Corrida","Wellness","Bem-estar","Produtos infantis","Suplementos","Apps e serviços","Finanças","Viagem","Acessórios","Experiências"];
-const marcas = [["Zolah","logos/avatar/zolah.jpg"],["Annalirisbeauty","logos/avatar/annalirisbeauty.jpg"],["Kandili","logos/avatar/kandili.jpg"],["Tactivity","logos/avatar/tactivity.jpg"]];
+const marcas = [["Dove","logos/avatar/dove.jpg"],["Zolah","logos/avatar/zolah.jpg"],["Annalirisbeauty","logos/avatar/annalirisbeauty.jpg"],["Kandili","logos/avatar/kandili.jpg"],["Tactivity","logos/avatar/tactivity.jpg"]];
 const bm = marcas.map(([n,l]) => `<div class="bitem"><div class="bring"><span><img src="${l}" alt="Logo ${n}"></span></div><small>${n}</small></div>`).join('');
 document.getElementById('bloop').innerHTML = bm + bm + bm + bm;
 const m = nichos.map(n => `<span>${n}</span>`).join('');
